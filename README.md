@@ -1,4 +1,4 @@
-# Uloz.to Çift Kayıtlı Dosya Temizleme Scripti
+# Uloz.to Çift (Find and delete duplicates) Kayıtlı Dosya Temizleme Scripti
 
 ## 📋 Açıklama
 Bu Python scripti, Rclone kullanarak Uloz.to bulut depolama hesabınızdaki çift kayıtlı MP4 ve MKV video dosyalarını otomatik olarak tespit eder ve siler. Script, aynı isme sahip dosyaları gruplar ve her gruptan en büyük boyutlu dosyayı koruyarak diğerlerini siler.
